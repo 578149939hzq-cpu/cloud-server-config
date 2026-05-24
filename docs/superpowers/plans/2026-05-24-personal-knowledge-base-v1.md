@@ -1,4 +1,4 @@
-# Personal Knowledge Base V1 Implementation Plan
+﻿# Personal Knowledge Base V1 Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -298,7 +298,7 @@ Expected:
 *** Update File: README-feishu-codex.md
 @@
  结合 OpenAI 官方 Codex 文档和 `cc-connect` 文档，可以把它理解成一句话：
- 
+
  > OpenAI 的 Codex 是一个运行在本地终端里的 coding agent，能在选定目录里读代码、改代码、跑命令；`cc-connect` 则把这个本地 agent 挂到飞书里，让你可以直接在飞书对话框里远程使用它。
 +
 +## 0. 这份文档在知识库里的位置
@@ -348,9 +348,9 @@ Expected:
 *** Update File: CHANGELOG.md
 @@
  ## 2026-05-24
- 
+
  ### Added
- 
+
  - Initial server config toolkit directory at `/root/cloud-server-config`
  - Top-level `README.md` as the toolkit index
  - `README-feishu-codex.md` as the mobile usage knowledge base
@@ -363,7 +363,7 @@ Expected:
 +- Domain documentation skeleton under `docs/`
 @@
  ### Initialized
- 
+
  - Git repository initialized in `/root/cloud-server-config`
  - Initial commit created:
    - `9e8aeb6 Initialize cloud server config toolkit`
@@ -940,21 +940,21 @@ Expected:
 +
 +## 现象
 +
-+- 
++-
 +
 +## 根因
 +
-+- 
++-
 +
 +## 处理过程
 +
-+1. 
-+2. 
-+3. 
++1.
++2.
++3.
 +
 +## 后续动作
 +
-+- 
++-
 *** End Patch
 ```
 
