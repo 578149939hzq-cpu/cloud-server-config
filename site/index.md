@@ -10,35 +10,41 @@ description: 公开导航页
 
 <section class="panel">
 
-## 这个项目做什么
+  <h2>这个项目做什么</h2>
 
-- 维护云端服务器配置知识
-- 维护移动端远程使用流程
-- 沉淀操作手册和模板
-
-</section>
-
-<section class="panel">
-
-## 当前结构
-
-- `docs/server/`：服务器维护
-- `docs/mobile/`：手机 / 飞书使用
-- `docs/projects/`：项目知识
-- `docs/runbooks/`：操作手册
-- `docs/templates/`：模板
+  <ul>
+    <li>维护云端服务器配置知识</li>
+    <li>维护移动端远程使用流程</li>
+    <li>沉淀操作手册和模板</li>
+  </ul>
 
 </section>
 
 <section class="panel">
 
-## 公开边界
+  <h2>当前结构</h2>
 
-这个页面不会展示：
+  <ul>
+    <li><code>docs/server/</code>：服务器维护</li>
+    <li><code>docs/mobile/</code>：手机 / 飞书使用</li>
+    <li><code>docs/projects/</code>：项目知识</li>
+    <li><code>docs/runbooks/</code>：操作手册</li>
+    <li><code>docs/templates/</code>：模板</li>
+  </ul>
 
-- 密钥
-- 代理订阅
-- 真实登录凭据
-- 内部排障细节
+</section>
+
+<section class="panel">
+
+  <h2>公开边界</h2>
+
+  <p>这个页面不会展示：</p>
+
+  <ul>
+    <li>密钥</li>
+    <li>代理订阅</li>
+    <li>真实登录凭据</li>
+    <li>内部排障细节</li>
+  </ul>
 
 </section>
