@@ -17,6 +17,7 @@
 - cc-connect 与飞书桥接
 - GitHub SSH 自检
 - 移动端使用和排障文档
+- 服务器如何读取并更新知识库仓库
 
 ## 与其他仓库的关系
 
@@ -24,3 +25,9 @@
 - 当前仓库：`/root/cloud-server-config`
 
 前者承载业务项目，后者承载环境、工具和知识库。
+
+与知识库读取相关的服务器路径固定为：
+
+```text
+/root/cloud-server-config
+```

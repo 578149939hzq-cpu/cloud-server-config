@@ -8,3 +8,4 @@
 - [Codex 诊断](codex-diagnosis.md)
 - [代理排障](proxy-troubleshooting.md)
 - [飞书机器人排障](feishu-bot-troubleshooting.md)
+- [知识库同步手册](knowledge-base-sync.md)

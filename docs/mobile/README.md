@@ -7,3 +7,4 @@
 - [飞书使用](feishu.md)
 - [ConnectBot 使用](connectbot.md)
 - [移动工作流](mobile-workflow.md)
+- [安卓 Obsidian 使用](obsidian-android.md)

@@ -25,6 +25,7 @@
 - [移动端总览](docs/mobile/README.md)
 - [飞书 + Codex 长文手册](README-feishu-codex.md)
 - [移动工作流](docs/mobile/mobile-workflow.md)
+- [安卓 Obsidian 使用](docs/mobile/obsidian-android.md)
 
 ### 项目知识
 
@@ -36,6 +37,7 @@
 - [操作手册总览](docs/runbooks/README.md)
 - [新服务器初始化](docs/runbooks/new-server-bootstrap.md)
 - [Codex 诊断](docs/runbooks/codex-diagnosis.md)
+- [知识库同步手册](docs/runbooks/knowledge-base-sync.md)
 
 ## 根目录脚本索引
 
