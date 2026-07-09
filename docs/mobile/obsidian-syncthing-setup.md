@@ -25,23 +25,25 @@ D:\UserData\Documents\云端服务器配置
 
 ## 当前推荐的免费方案
 
-这套免费方案分成两层：
+这套免费方案现在只保留一条主链路：
 
-### 第 1 层：手机和电脑之间同步文件
+### 主链路：手机和电脑之间同步文件
 
 用 Syncthing。
 
 它负责把电脑上的知识库文件夹同步到手机本地目录。
 
-### 第 2 层：服务器读取最新知识
+### 可选备份：电脑推送到 GitHub
 
-继续走现有方案：
+如果想保留版本历史，电脑端仍然可以把知识库提交到 GitHub。
+但这一步不是手机和电脑同步所必需的。
 
 ```text
-电脑 Git 提交和推送
-  -> GitHub
-  -> 服务器 git pull
-  -> 服务器 Codex 读取
+电脑 Obsidian
+  <-> Syncthing
+  <-> 手机 Obsidian
+
+电脑 Git -> GitHub 只是可选备份
 ```
 
 ## 你应该同步哪一层
@@ -112,7 +114,7 @@ D:\UserData\Documents\云端服务器配置
 
 等同步完成后，再在手机 Obsidian 里打开这个目录作为 vault。
 
-### 第五步：日常维护保持原流程
+### 第五步：日常维护保持本机同步
 
 手机负责：
 
@@ -123,13 +125,13 @@ D:\UserData\Documents\云端服务器配置
 电脑负责：
 
 - 整理结构
-- Git 提交
-- 推到 GitHub
+- 解决同步冲突
+- 需要备份时再 Git 提交并推到 GitHub
 
-服务器负责：
+服务器相关：
 
-- `git pull --ff-only`
-- 让 Codex 读取最新内容
+- 已不再续费
+- 不作为当前同步链路的一部分
 
 ## 小米手机要特别注意什么
 
@@ -148,15 +150,15 @@ D:\UserData\Documents\云端服务器配置
 1. 手机上记内容
 2. 让 Syncthing 回到电脑
 3. 电脑上统一整理
-4. 电脑上运行同步脚本推 GitHub
-5. 服务器 `git pull --ff-only`
+4. 需要备份时，电脑上再运行同步脚本推 GitHub
 
 ## 这套方案的优点
 
 - 免费
 - 不需要自己开发同步软件
 - 不需要买 Obsidian Sync
-- 保留你现在的 GitHub 和服务器 Codex 工作流
+- 不依赖云服务器
+- GitHub 只作为可选备份
 
 ## 这套方案的边界
 
@@ -164,14 +166,13 @@ D:\UserData\Documents\云端服务器配置
 
 它不替代：
 
-- Git 提交
-- GitHub 推送
-- 服务器 `git pull`
+- Git 提交和 GitHub 推送
+- 多人协作
+- Obsidian Sync 的云端历史和冲突处理
 
 所以你可以把它理解成：
 
 ```text
 Syncthing 负责手机 <-> 电脑
-Git 负责电脑 -> GitHub
-服务器 git pull 负责 GitHub -> 服务器 Codex
+Git 只负责电脑 -> GitHub 的可选备份
 ```
