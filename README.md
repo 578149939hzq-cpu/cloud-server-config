@@ -26,6 +26,8 @@
 - [飞书 + Codex 长文手册](README-feishu-codex.md)
 - [移动工作流](docs/mobile/mobile-workflow.md)
 - [安卓 Obsidian 使用](docs/mobile/obsidian-android.md)
+- [我的知识库日常使用说明](docs/mobile/daily-knowledge-workflow.md)
+- [安卓 + Windows 免费同步方案](docs/mobile/obsidian-syncthing-setup.md)
 
 ### 项目知识
 
@@ -75,3 +77,4 @@
 2. 根目录主要保留脚本、索引和少量顶层说明
 3. 不把任何敏感信息写进公开页面或公开仓库内容
 4. 电脑端以 Obsidian 为主，手机端以查看和轻量补充为主
+ okay

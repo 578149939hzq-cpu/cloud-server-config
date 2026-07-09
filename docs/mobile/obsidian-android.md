@@ -53,3 +53,15 @@
 现阶段不把安卓端直推 GitHub 作为默认方案，也不把手机当成服务器运维主入口。
 
 安卓直推 GitHub 只作为后续进阶方案，等当前主链路稳定后再考虑。
+
+## 当前推荐的免费同步路线
+
+如果不购买 Obsidian Sync，当前推荐路线是：
+
+- 手机和电脑之间：Syncthing
+- 电脑到 GitHub：Git
+- 服务器读取：`git pull --ff-only`
+
+详细步骤见：
+
+- [安卓 + Windows 免费同步方案](obsidian-syncthing-setup.md)
